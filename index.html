@@ -1,486 +1,340 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gakeer Deng - Personal Portfolio</title>
+    <title>Portfolio | Gakeer Deng</title>
 
-    <style>
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-            line-height: 1.7;
-        }
-
-        header {
-            background-color: #172554;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        .profile {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid white;
-            margin-bottom: 15px;
-        }
-
-        header h1 {
-            font-size: 32px;
-        }
-
-        nav {
-            margin-top: 20px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #facc15;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
-        }
-
-        section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-
-        h2 {
-            color: #172554;
-            margin-bottom: 15px;
-            border-bottom: 2px solid #ddd;
-            padding-bottom: 8px;
-        }
-
-        h3 {
-            color: #172554;
-            margin-top: 12px;
-        }
-
-        ul, ol {
-            margin-left: 25px;
-        }
-
-        .highlight {
-            color: #2563eb;
-            font-weight: bold;
-        }
-
-        .project {
-            background-color: #f1f5f9;
-            padding: 15px;
-            margin: 12px 0;
-            border-left: 4px solid #2563eb;
-            border-radius: 5px;
-        }
-
-        a {
-            color: #2563eb;
-        }
-
-        footer {
-            background-color: #172554;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        input, textarea {
-            width: 100%;
-            padding: 12px;
-            margin: 8px 0;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
-
-        button {
-            background-color: #172554;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #2563eb;
-        }
-
-    </style>
-
+    
+    <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 
 <body>
 
-    <!-- HEADER AND PROFILE -->
+    
+    <h1>Gakeer Deng</h1>
 
-    <header>
+    <img src="images/profile.jpg"
+         alt="Portrait of Gakeer Deng"
+         title="Gakeer Deng"
+         width="200" height="200">
 
-        <img src="images/profile.jpg"
-             alt="Gakeer Deng Profile Picture"
-             class="profile">
+    <p>Software Engineering Student | Aspiring Full Stack Web Developer</p>
 
-        <h1>Gakeer Deng</h1>
+    <hr>
 
-        <p>Software Engineering Student | Aspiring Full-Stack Developer</p>
+    
+    <p>
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#education">Education</a> |
+        <a href="#contact">Contact</a> |
+        <a href="projects.html">All Projects</a>
+    </p>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#inspiration">Inspiration</a>
-            <a href="#skills">Skills</a>
-            <a href="#roadmap">Roadmap</a>
-            <a href="#tools">Tools</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <hr>
 
-    </header>
+     <h2 id="about">About Me</h2>
 
+<p>
+    I am a 3<sup>rd</sup> year
+    <strong>Software Engineering</strong> student.
+    I <em>really</em> enjoy building websites, and my current goal is to
+    <mark>become a full-stack web developer</mark>.
+</p>
 
-    <main>
+<p>
+    Languages I have used:
+    <b>Python</b>, <b>C++</b> and <i>a little</i>
+    JavaScript.
+</p>
 
-        <!-- ABOUT ME -->
-
-        <section id="about">
-
-            <h2>About Me</h2>
-
-            <p>
-                I am a third-year Software Engineering student
-                at Addis Ababa Science and Technology University
-                (AASTU). I am passionate about technology,
-                programming, and developing software applications.
-            </p>
-
-            <p>
-                I enjoy learning how websites and software applications
-                are developed. My biggest goal is to become a
-                <span class="highlight">Full-Stack Web Developer</span>.
-            </p>
-
-            <p>
-                I have learned C++ and Python, and I have basic
-                knowledge of JavaScript. Currently, I am improving
-                my skills in HTML, CSS, and web development.
-            </p>
-
-            <p>
-                I believe that consistent practice, patience,
-                and hard work are the keys to becoming a good programmer.
-            </p>
-
-        </section>
+<p>
+    Fun fact: I drink 2 litres of H<sub>2</sub>O while coding every day.
+</p>
 
 
-        <!-- WHAT INSPIRES ME -->
+    
+    <h2 id="skills">Skills</h2>
 
-        <section id="inspiration">
-
-            <h2>What Inspires Me</h2>
-
-            <blockquote>
-                "The best way to predict the future is to invent it."
-                <br>
-                — Alan Kay
-            </blockquote>
-
-            <p>
-                I am inspired by technology and the ability to solve
-                real-world problems through programming.
-            </p>
-
-            <p>
-                My personal belief is that practice makes progress.
-                Every day is an opportunity to learn something new
-                and improve my programming skills.
-            </p>
-
-            <p>
-                <strong>My favorite quote:</strong>
-                Never stop learning and never give up.
-            </p>
-
-        </section>
-
-
-        <!-- MY SKILLS -->
-
-        <section id="skills">
-
-            <h2>My Skills</h2>
-
-            <h3>Programming Languages</h3>
-
-            <ul>
+    <ul>
+        <li>Programming Languages
+            <ul type="square">
                 <li>C++</li>
                 <li>Python</li>
                 <li>JavaScript (Basic)</li>
             </ul>
+        </li>
 
-            <h3>Web Development</h3>
-
-            <ul>
-                <li>HTML (Learning)</li>
+        <li>Web Development
+            <ul type="circle">
+                <li>HTML</li>
                 <li>CSS (Learning)</li>
                 <li>JavaScript (Learning)</li>
             </ul>
+        </li>
 
-            <h3>Database Skills</h3>
-
+        <li>Soft Skills
             <ul>
-                <li>MySQL (Academic Experience)</li>
-                <li>SQLite (Academic Experience)</li>
-            </ul>
-
-            <h3>Other Skills</h3>
-
-            <ul>
-                <li>Problem Solving</li>
                 <li>Teamwork</li>
                 <li>Communication</li>
-                <li>Continuous Learning</li>
+                <li>Problem Solving</li>
             </ul>
+        </li>
+    </ul>
 
-        </section>
+    
+    <h3>My Learning Roadmap</h3>
 
+    <ol type="1">
+        <li>HTML structure and content</li>
+        <li>CSS layout and design</li>
+        <li>JavaScript and the DOM</li>
+        <li>PHP and databases</li>
+        <li>React and Node.js</li>
+        <li>Deploy my portfolio online</li>
+    </ol>
 
-        <!-- LEARNING ROADMAP -->
+    
+    <h3>Tools I Use</h3>
 
-        <section id="roadmap">
+    <dl>
+        <dt>VS Code</dt>
+        <dd>The code editor I use for writing programs.</dd>
 
-            <h2>My Learning Roadmap</h2>
+        <dt>Chrome DevTools</dt>
+        <dd>Helps inspect HTML and find webpage errors.</dd>
 
-            <p>
-                My journey toward becoming a Full-Stack Developer:
-            </p>
+        <dt>Git and GitHub</dt>
+        <dd>Used to save code versions and share projects.</dd>
+    </dl>
 
-            <ol>
-                <li>Learn HTML structure and content.</li>
-                <li>Learn CSS layout and web design.</li>
-                <li>Learn JavaScript and the DOM.</li>
-                <li>Learn Git and GitHub.</li>
-                <li>Learn frontend frameworks.</li>
-                <li>Learn backend development with Python.</li>
-                <li>Learn databases and server-side programming.</li>
-                <li>Build real-world web applications.</li>
-                <li>Deploy my portfolio online.</li>
-            </ol>
+    <hr>
 
-        </section>
 
+<h2 id="projects">Projects</h2>
 
-        <!-- TOOLS I USE -->
 
-        <section id="tools">
 
-            <h2>Tools I Use</h2>
+<h3>1. Simple Calculator</h3>
 
-            <h3>1. Visual Studio Code</h3>
+<img src="images/project-calculator.png"
+alt="Screenshot of simple Calculator" width="400" height="250">
 
-            <p>
-                My main code editor for writing and testing programs.
-            </p>
+<p>
+    A calculator that adds, subtracts, multiplies
+    and divides.
+</p>
 
-            <h3>2. Google Chrome</h3>
+<p>
+    <strong>Technology:</strong> HTML, CSS and JavaScript
+</p>
 
-            <p>
-                I use Chrome to test websites and inspect web pages
-                using Developer Tools.
-            </p>
 
-            <h3>3. Git and GitHub</h3>
 
-            <p>
-                I use Git to manage code versions and GitHub
-                to store and share my projects online.
-            </p>
 
-        </section>
+<h3>2. Library Management System</h3>
 
+<img src="images/project-library.png"
+alt="Screenshot of library management system" width="400" height="250">
 
-        <!-- MY PROJECTS -->
+<p>
+    A console program for borrowing and returning books.
+</p>
 
-        <section id="projects">
+<p>
+    <strong>Technology:</strong> C++
+</p>
 
-            <h2>My Projects</h2>
 
-            <div class="project">
 
-                <h3>1. C++ Programming Projects</h3>
 
-                <p>
-                    Basic programming exercises using functions,
-                    arrays, structures, sorting algorithms,
-                    and file handling.
-                </p>
+<h3>3. My First Program</h3>
 
-                <p><strong>Technology:</strong> C++</p>
+<p>
+    The first thing I wrote in Python was
+    <code>print("Hello, World!")</code>.
+    Later I wrote this loop:
+</p>
 
-            </div>
+<pre><code>for i in range(3):
+    print("Hello", i)</code></pre>
 
+<p>
+    <strong>Technology:</strong> Python
+</p>
 
-            <div class="project">
 
-                <h3>2. Hotel Reservation System</h3>
 
-                <p>
-                    An academic database project designed to manage
-                    hotel rooms, guests, bookings, and payments.
-                </p>
 
-                <p><strong>Technology:</strong> MySQL and MongoDB</p>
+<p>
+    <a href="projects.html">See all my projects →</a>
+</p>
 
-            </div>
+<hr>
 
 
-            <div class="project">
 
-                <h3>3. Personal Portfolio Website</h3>
 
-                <p>
-                    My personal website built using HTML and CSS
-                    to introduce myself, my skills, education,
-                    and projects.
-                </p>
+    <h2 id="education">Education</h2>
 
-                <p><strong>Technology:</strong> HTML and CSS</p>
-
-            </div>
-
-
-            <div class="project">
-
-                <h3>4. Python Programming Projects</h3>
-
-                <p>
-                    Beginner programming exercises and problem-solving
-                    activities using Python.
-                </p>
-
-                <p><strong>Technology:</strong> Python</p>
-
-            </div>
-
-        </section>
-
-
-        <!-- MY EDUCATION -->
-
-        <section id="education">
-
-            <h2>My Education</h2>
-
-            <h3>University</h3>
-
-            <p>
-                Addis Ababa Science and Technology University (AASTU)
-            </p>
-
-            <p>Department: Software Engineering</p>
-
-            <p>Academic Level: Third Year</p>
-
-            <h3>Areas of Study</h3>
-
-            <ul>
-                <li>Data Structures and Algorithms</li>
-                <li>Object-Oriented Programming</li>
-                <li>Computer Organization and Architecture</li>
-                <li>Internet Programming</li>
-                <li>Database Systems</li>
-            </ul>
-
-        </section>
-
-
-        <!-- CONTACT ME -->
-
-        <section id="contact">
-
-            <h2>Contact Me</h2>
-
-            <p>
-                I am always interested in learning, connecting
-                with other developers, and working on new projects.
-            </p>
-
-            <p>Email: your-email@example.com</p>
-
-            <p>
-                GitHub:
-                <a href="https://github.com/"
-                   target="_blank">
-                    Visit My GitHub
-                </a>
-            </p>
-
-            <h3>Send Me a Message</h3>
-
-            <form>
-
-                <input type="text"
-                       placeholder="Enter your name"
-                       required>
-
-                <input type="email"
-                       placeholder="Enter your email"
-                       required>
-
-                <textarea rows="5"
-                          placeholder="Write your message">
-                </textarea>
-
-                <button type="submit">
-                    Send Message
-                </button>
-
-            </form>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <p>
-            &copy; 2026 Gakeer Deng. All Rights Reserved.
-        </p>
-
-        <p>Designed and Developed by Gakeer Deng.</p>
-
-    </footer>
+    <p>
+        I am a third-year Software Engineering student
+        at Addis Ababa Science and Technology University (AASTU).
+        <p>Academic Year: 2023 - Present</p>
+    </p>
+
+    
+    <table border="1" cellpadding="8" cellspacing="0">
+
+        <caption>
+            Academic Record — BSc in Software Engineering
+        </caption>
+
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Semester</th>
+                <th>Course</th>
+                <th>Credit Hours</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="4">Year 1</td>
+                <td rowspan="2">Semester I</td>
+                <td>Fundamentals of Programming</td>
+                <td>5</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Applied Mathematics I</td>
+                <td>4</td>
+                <td>B+</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">Semester II</td>
+                <td>Object Oriented Programming</td>
+                <td>5</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Discrete Mathematics</td>
+                <td>4</td>
+                <td>B</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">Year 2</td>
+                <td rowspan="2">Semester I</td>
+                <td>Data Structures &amp; Algorithms</td>
+                <td>5</td>
+                <td>A-</td>
+            </tr>
+
+            <tr>
+                <td>Internet Programming I</td>
+                <td>5</td>
+                <td>A</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th colspan="3">Total credit hours</th>
+                <th>28</th>
+                <th></th>
+            </tr>
+        </tfoot>
+
+    </table>
+
+<hr>
+
+
+
+  <h2 id="contact">Contact</h2>
+
+    <p>
+        Address:<br>
+        Addis Ababa,<br>
+        Ethiopia
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:gakeer.deng@aastustudent.edu.et">
+            gakeer.deng@aastustudent.edu.et
+        </a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:+251928548196">
+            +251 92 854 8196
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/gakeerdeng03">
+            github.com/gakeerdeng03
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/">
+            LinkedIn Profile
+        </a>
+    </p>
+
+    
+    <p>
+        <a href="files/cv.pdf" download>
+            Download my CV (PDF)
+        </a>
+    </p>
+
+    
+    <h3>Connect with me</h3>
+
+    <img src="images/connect-banner.png"
+         usemap="#connectmap"
+         alt="Connect banner: GitHub, LinkedIn, Email"
+         width="600" height="200">
+
+    <map name="connectmap">
+
+        <area shape="rect"
+              coords="20,40,180,160"
+              href="https://github.com/gakeerdeng03"
+              alt="GitHub">
+
+        <area shape="circle"
+              coords="300,100,70"
+              href="https://www.linkedin.com/"
+              alt="LinkedIn">
+
+        <area shape="rect"
+              coords="420,40,580,160"
+              href="mailto:gakeer.deng@aastustudent.edu.et"
+              alt="Email">
+
+    </map>
+
+    <hr>
+
+    <p>
+        &copy; 2026 Gakeer Deng. All Rights Reserved.
+    </p>
 
 </body>
-
 </html>
