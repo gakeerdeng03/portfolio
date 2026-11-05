@@ -12,7 +12,12 @@
 
 <body>
 
+    <header>
+
+    <canvas id="logo" width="120" height="120">Abebe Kebede logo</canvas>   
     
+</header>
+
     <h1>Gakeer Deng</h1>
 
     <img src="images/profile.jpg"
@@ -69,10 +74,16 @@
         <h2>About Me</h2>
         
 <p>
-    I am a 3<sup>rd</sup> year
-    <strong>Software Engineering</strong> student.
-    I <em>really</em> enjoy building websites, and my current goal is to
-    <mark>become a full-stack web developer</mark>.
+    I am a Software Engineering student at
+    <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>.
+    I am learning
+    <abbr title="HyperText Markup Language">HTML</abbr>
+    to build websites and improve my web development skills.
+</p>
+
+<p>
+    My favourite tag is &lt;main&gt;, because it tells the browser
+    where the important content is &amp; helps screen readers.
 </p>
 
   <h3>Hear my introduction</h3> 
@@ -163,7 +174,18 @@
     </meter>
 </p>
 
-        </li>
+    </li>
+
+    <!-- Lab 14: Skills Bar Chart -->
+<section id="skill-chart">
+
+    <h2>My Skills Chart</h2>
+
+    <canvas id="chart" width="300" height="150">
+        A chart showing my skill levels.
+    </canvas>
+
+</section>
 
         <li>Soft Skills
             <ul>
@@ -270,13 +292,9 @@ alt="Screenshot of library management system" width="400" height="250">
     <section id="education">
         <h2>Education</h2>
 
-    <p>
-        I am a third-year Software Engineering student
-        at Addis Ababa Science and Technology University (AASTU).
-        <p>Academic Year: 2023 - Present</p>
-    </p>
+    <p>Addis Ababa Science and Technology University,
+<time datetime="2023-09">September 2023</time> – present</p>
 
-    
     <table border="1" cellpadding="8" cellspacing="0">
 
         <caption>
@@ -375,12 +393,7 @@ alt="Screenshot of library management system" width="400" height="250">
         </a>
     </p>
 
-    <p>
-        Phone:
-        <a href="tel:+251928548196">
-            +251 92 854 8196
-        </a>
-    </p>
+    <a href="tel:+251911223344">+251&nbsp;911&nbsp;223&nbsp;344</a>
 
     <p>
         GitHub:
@@ -572,9 +585,59 @@ Thank you.</textarea>
 
     </main>
      <footer>
-    <p>
-        &copy; 2026 Gakeer Deng. All Rights Reserved.
-    </p>
+
+        <p>&copy; 2026 Gakeer Deng. All rights reserved.</p>
+   
+    <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
 </footer>
+
+ <!-- Lab 14: JavaScript Canvas Logo -->
+<script>
+    const canvas = document.getElementById('logo');
+    const ctx = canvas.getContext('2d');
+
+    // 1. Blue square background
+    ctx.fillStyle = "#1f5fa8";
+    ctx.fillRect(0, 0, 120, 120);
+
+    // 2. White circle
+    ctx.beginPath();
+    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
+
+    // 3. Initials in the middle
+    ctx.fillStyle = "#1f5fa8";
+    ctx.font = "bold 36px Arial";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("GD", 60, 62);
+
+        // 4. Skills Bar Chart
+    const chart = document.getElementById('chart');
+    const chartCtx = chart.getContext('2d');
+
+    // HTML bar - 80%
+    chartCtx.fillStyle = "#1f5fa8";
+    chartCtx.fillRect(20, 34, 40, 96);
+
+    // CSS bar - 60%
+    chartCtx.fillStyle = "#28a745";
+    chartCtx.fillRect(110, 58, 40, 72);
+
+    // JavaScript bar - 40%
+    chartCtx.fillStyle = "#f39c12";
+    chartCtx.fillRect(200, 82, 40, 48);
+
+    // Skill names
+    chartCtx.fillStyle = "black";
+    chartCtx.font = "12px Arial";
+    chartCtx.textAlign = "center";
+
+    chartCtx.fillText("HTML", 40, 145);
+    chartCtx.fillText("CSS", 130, 145);
+    chartCtx.fillText("JavaScript", 220, 145);
+</script>
+
 </body>
 </html>
