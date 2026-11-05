@@ -352,6 +352,69 @@ alt="Screenshot of library management system" width="400" height="250">
 
     </section>
     
+<h3>Send me a message</h3>
+
+    <form action="thank-you.html" method="get">
+
+        <fieldset>
+            <legend>Your Details</legend>
+
+            <p>
+                <label for="fullname">Full name:</label>
+                <input type="text" id="fullname"
+                       name="fullname" value="Gakeer Deng">
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email"
+                       value="gakeer.deng@aastustudent.edu.et">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Message</legend>
+
+            <p>
+                <label for="reason">
+                    Reason for contacting me:
+                </label>
+
+                <select id="reason" name="reason">
+                    <option value="internship">Internship offer</option>
+                    <option value="freelance">Freelance project</option>
+                    <option value="fulltime">Full-time job</option>
+                    <option value="group">Group project</option>
+                    <option value="tutoring">Tutoring</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message"
+                          rows="6" cols="40"
+                          placeholder="Write your message here...">Hello Gakeer,
+
+I am interested in connecting with you about a possible internship opportunity. I would like to learn more about your skills and projects.
+
+I look forward to hearing from you.
+
+Thank you.</textarea>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Send Message</button>
+            <button type="reset">Clear</button>
+        </p>
+
+    </form>
+
+</section>
+
     </main>
      <footer>
     <p>
