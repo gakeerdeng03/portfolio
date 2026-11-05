@@ -22,6 +22,33 @@
 
     <p>Software Engineering Student | Aspiring Full Stack Web Developer</p>
 
+     <button type="button"
+    onclick="document.getElementById('hireDialog').showModal()">
+    Hire me
+</button>
+
+<dialog id="hireDialog">
+
+    <h2>Available for internships</h2>
+
+    <p>
+        I am available for internships and freelance web projects
+        from June 2027.
+    </p>
+
+    <p>
+        <a href="#contact">Send me a message</a>
+        or
+        <a href="files/cv.pdf" download>download my CV</a>.
+    </p>
+
+    <button type="button"
+        onclick="document.getElementById('hireDialog').close()">
+        Close
+    </button>
+
+</dialog>
+
     <hr>
 
     
@@ -105,6 +132,37 @@
                 <li>CSS (Learning)</li>
                 <li>JavaScript (Learning)</li>
             </ul>
+
+          <h3>Skill Levels</h3>
+
+<p>
+    <label for="lvl-html">HTML</label>
+    <meter id="lvl-html" value="0.8" min="0" max="1">
+        80%
+    </meter>
+</p>
+ <p>
+    <label for="lvl-cpp">C++</label>
+    <meter id="lvl-cpp" value="0.6" min="0" max="1">
+        60%
+    </meter>
+</p>
+
+<p>
+    <label for="lvl-python">Python</label>
+    <meter id="lvl-python" value="0.7" min="0" max="1">
+        70%
+    </meter>
+</p>
+
+<p>
+    <label for="lvl-js">JavaScript</label>
+    <meter id="lvl-js" value="0.2" min="0" max="1"
+        low="0.3" high="0.7" optimum="1">
+        20%
+    </meter>
+</p>
+
         </li>
 
         <li>Soft Skills
@@ -223,6 +281,15 @@ alt="Screenshot of library management system" width="400" height="250">
 
         <caption>
             Academic Record — BSc in Software Engineering
+            <p>
+    <label for="degree">Degree progress:</label>
+
+    <progress id="degree" value="40" max="100">
+        40%
+    </progress>
+
+    40%
+</p>
         </caption>
 
         <thead>
@@ -337,7 +404,6 @@ alt="Screenshot of library management system" width="400" height="250">
     </p>
 
 
-   <!-- University Location -->
 <h3>Where I study</h3>
 
 <iframe
