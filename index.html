@@ -373,6 +373,63 @@ alt="Screenshot of library management system" width="400" height="250">
             </p>
         </fieldset>
 
+        
+        <fieldset>
+            <legend>Project Details</legend>
+
+            <label for="phone">Phone (optional):</label>
+            <input type="text" id="phone" name="phone"
+                   pattern="0[79][0-9]{8}"
+                   title="10 digits starting with 09 or 07">
+            <br><br>
+
+            <p>Preferred contact method:</p>
+
+            <input type="radio" id="by-email"
+                   name="contact-method" value="email" checked>
+            <label for="by-email">Email</label>
+
+            <input type="radio" id="by-phone"
+                   name="contact-method" value="phone">
+            <label for="by-phone">Phone</label>
+
+            <br><br>
+
+            <label for="meeting">Preferred meeting date:</label>
+            <input type="date" id="meeting" name="meeting"
+                   min="2026-11-01">
+            <br><br>
+
+            <label for="weeks">Project length (weeks):</label>
+            <input type="number" id="weeks" name="weeks"
+                   min="1" max="52" step="1">
+            <br><br>
+
+            <label for="brief">Attach a project brief:</label>
+            <input type="file" id="brief" name="brief">
+            <br><br>
+
+            <label for="colour">Preferred website colour:</label>
+            <input type="color" id="colour" name="colour"
+                   value="#1f5fa8">
+            <br><br>
+
+            <label for="rating">
+                How much do you like my portfolio? (1–10)
+            </label>
+            <input type="range" id="rating" name="rating"
+                   min="1" max="10" value="7">
+            <br><br>
+
+            <!-- Your Turn: Budget -->
+            <label for="budget">Your Budget (ETB):</label>
+            <input type="number" id="budget" name="budget"
+                   min="1000" step="500">
+
+        </fieldset>
+
+        <br>
+
         <fieldset>
             <legend>Your Message</legend>
 
@@ -401,6 +458,10 @@ alt="Screenshot of library management system" width="400" height="250">
 I am interested in connecting with you about a possible internship opportunity. I would like to learn more about your skills and projects.
 
 I look forward to hearing from you.
+ 
+<br> 
+<input type="checkbox" id="copy" name="copy" value="yes"> 
+<label for="copy">Send me a copy of this message</label> 
 
 Thank you.</textarea>
             </p>
