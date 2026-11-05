@@ -1,13 +1,15 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:03.000
-This is my Simple Calculator, written in Python.
+Welcome to my Simple Calculator project.
 
 00:00:03.000 --> 00:00:06.000
-I enter the first number, 12, and the operator +.
+First, I enter 12 and select the addition operator.
 
 00:00:06.000 --> 00:00:09.000
-Then I enter the second number, 30.
+Next, I enter the second number, which is 30.
 
 00:00:09.000 --> 00:00:12.000
-The program prints the result: 42.
+Finally, the calculator gives me the result, 42.
+00:00:12.000 --> 00:00:14.000
+Thank you for watching my calculator demonstration.
