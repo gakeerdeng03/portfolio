@@ -6,8 +6,13 @@
 
     <title>Portfolio | Gakeer Deng</title>
 
-    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+rel="stylesheet">
+
     <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
@@ -18,16 +23,18 @@
     
 </header>
 
-    <h1>Gakeer Deng</h1>
+    <h1> Gakeer Deng </h1>
 
     <img src="images/profile.jpg"
          alt="Portrait of Gakeer Deng"
          title="Gakeer Deng"
          width="200" height="200">
 
-    <p>Software Engineering Student | Aspiring Full Stack Web Developer</p>
+    <p class="tagline">
+    Software Engineering student and aspiring web developer.
+</p>
 
-     <button type="button"
+     <button type="button" class="btn"
     onclick="document.getElementById('hireDialog').showModal()">
     Hire me
 </button>
@@ -57,14 +64,14 @@
     <hr>
 
     
-    <p>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#education">Education</a> |
-        <a href="#contact">Contact</a> |
+    <nav>
+        <a href="#about">About</a> 
+        <a href="#skills">Skills</a> 
+        <a href="#projects">Projects</a> 
+        <a href="#education">Education</a> 
+        <a href="#contact">Contact</a> 
         <a href="projects.html">All Projects</a>
-    </p>
+    </nav>
 
     <hr>
     
@@ -103,12 +110,44 @@
 </p>
 
 
+<!-- What Inspires Me Section -->
+<section id="inspiration">
+
+    <h2>What Inspires Me</h2>
+
+    <blockquote>
+        "The best way to predict the future is to invent it."
+        — Alan Kay
+    </blockquote>
+
+    <p>
+        My teacher always says "practice beats theory",
+        so I code every day.
+    </p>
+
+    <p>
+        Book I am reading:
+        <cite>Clean Code</cite> by Robert C. Martin
+    </p>
+
+    <h3>A talk I recommend</h3>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        title="Recommended YouTube Talk"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
     
     <h2 id="skills">Skills</h2>
 
     <ul>
         <li>Programming Languages
-            <ul type="square">
+            <ul>
                 <li>C++</li>
                 <li>Python</li>
                 <li>JavaScript (Basic)</li>
@@ -116,7 +155,7 @@
         </li>
 
         <li>Web Development
-            <ul type="circle">
+            <ul>
                 <li>HTML</li>
                 <li>CSS (Learning)</li>
                 <li>JavaScript (Learning)</li>
@@ -154,7 +193,6 @@
 
     </li>
 
-    <!-- Lab 14: Skills Bar Chart -->
 <section id="skill-chart">
 
     <h2>My Skills Chart</h2>
@@ -177,7 +215,7 @@
     
     <h3>My Learning Roadmap</h3>
 
-    <ol type="1">
+    <ol>
         <li>HTML structure and content</li>
         <li>CSS layout and design</li>
         <li>JavaScript and the DOM</li>
@@ -206,7 +244,7 @@
 <section id="projects">
     <h2>Projects</h2>
 
-<article>
+<article class="card">
     <h3>1. Simple Calculator</h3>
 
 <img src="images/project-calculator.png"
@@ -223,7 +261,7 @@ alt="Screenshot of simple Calculator" width="400" height="250">
 
 </article>
 
-<article>
+<article class="card">
 <h3>2. Library Management System</h3>
 
 <img src="images/project-library.png"
@@ -239,7 +277,7 @@ alt="Screenshot of library management system" width="400" height="250">
 
 </article>
 
-<article>
+<article class="card">
     <h3>3. My First Program</h3>
 
 <p>
@@ -273,7 +311,7 @@ alt="Screenshot of library management system" width="400" height="250">
     <p>Addis Ababa Science and Technology University,
 <time datetime="2023-09">September 2023</time> – present</p>
 
-    <table border="1" cellpadding="8" cellspacing="0">
+    <table>
 
         <caption>
             Academic Record — BSc in Software Engineering
@@ -506,7 +544,6 @@ alt="Screenshot of library management system" width="400" height="250">
                    min="1" max="10" value="7">
             <br><br>
 
-            <!-- Your Turn: Budget -->
             <label for="budget">Your Budget (ETB):</label>
             <input type="number" id="budget" name="budget"
                    min="1000" step="500">
@@ -553,8 +590,8 @@ Thank you.</textarea>
         </fieldset>
 
         <p>
-            <button type="submit">Send Message</button>
-            <button type="reset">Clear</button>
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
         </p>
 
     </form>
