@@ -50,7 +50,7 @@ header .tagline {
 
  nav a:link,
  nav a:visited {
-    color: white;
+    color: var(--text);
     border-color: rgba(255, 255, 255, 0.6);
 }
 
