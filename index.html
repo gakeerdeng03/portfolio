@@ -17,50 +17,40 @@ rel="stylesheet">
 
 <body>
 
-    <header id ="top">
+  <header id="top">
 
-    <canvas id="logo" width="120" height="120">Abebe Kebede logo</canvas>   
-    
-</header>
+    <!-- Portfolio Logo -->
+    <canvas id="logo" width="120" height="120">
+        Abebe Kebede logo
+    </canvas>
 
-    <h1> Gakeer Deng </h1>
-
+    <!-- Profile Picture -->
     <img src="images/profile.jpg"
-         alt="Portrait of Gakeer Deng"
-         title="Gakeer Deng"
-         width="200" height="200">
+         alt="Portrait of Abebe Kebede smiling"
+         title="Abebe Kebede"
+         width="200"
+         height="200">
 
-    <p class="tagline">
-    Software Engineering student and aspiring web developer.
-</p>
+    <!-- Name and Introduction -->
+    <div class="hero-text">
 
-     <button type="button" class="btn"
-    onclick="document.getElementById('hireDialog').showModal()">
-    Hire me
-</button>
+        <h1>Gakeer Deng</h1>
 
-<dialog id="hireDialog">
+        <p class="tagline">
+            Software Engineering student and aspiring web developer.
+        </p>
 
-    <h2>Available for internships</h2>
+        <button type="button" class="btn">
+            Hire me
+        </button>
 
-    <p>
-        I am available for internships and freelance web projects
-        from June 2027.
-    </p>
+        <dialog id="hireDialog">
+            <!-- Keep your existing dialog contents here -->
+        </dialog>
 
-    <p>
-        <a href="#contact">Send me a message</a>
-        or
-        <a href="files/cv.pdf" download>download my CV</a>.
-    </p>
+    </div>
 
-    <button type="button"
-        onclick="document.getElementById('hireDialog').close()">
-        Close
-    </button>
-
-</dialog>
-
+</header>
     <hr>
 
     
@@ -439,20 +429,19 @@ height="250">
 
   <section id="contact">
     <h2>Contact</h2>
-
     <p>
         Address:<br>
         Addis Ababa,<br>
         Ethiopia
     </p>
 
-    <p>
+     <div class="contact-links">
         Email:
         <a href="mailto:gakeer.deng@aastustudent.edu.et">
             gakeer.deng@aastustudent.edu.et
         </a>
     </p>
-
+      phone:
     <a href="tel:+251911223344">+251&nbsp;911&nbsp;223&nbsp;344</a>
 
     <p>
@@ -471,11 +460,13 @@ height="250">
 
     
     <p>
+        Download CV:
         <a href="files/cv.pdf" download>
             Download my CV (PDF)
         </a>
     </p>
-
+    
+    </div>
 
 <h3>Where I study</h3>
 
